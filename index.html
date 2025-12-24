@@ -1,0 +1,156 @@
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Responsivite</title>
+   <style>
+      *{
+         margin: 0;
+         padding: 0; box-sizing: border-box;
+      }
+
+      body{font-family: Arial, Helvetica, sans-serif;
+         background: #f6f7f8;
+         color: #333;
+      }
+      .header{
+         background: #0a3cff;
+         color: aliceblue;
+         text-align: center;
+         padding: 20px 10px;         
+      }
+
+      .header h1{
+         font-size: 2.5rem;
+      }
+
+      .container{
+         display: flex;
+         gap: 30px;
+         max-width: 1100px;
+         margin: auto;
+         padding: 40px 20px;
+      }
+      
+      .content{
+         flex: 2;
+      }
+      
+      .content h2{
+         margin-bottom: 15px;
+      }
+      .content p{
+         margin-bottom: 15px;
+         line-height: 1.6;
+      }
+
+      .btn{
+         display: inline-block;
+         padding: 12px 40px;
+         background: #0a3cff;
+         color: aliceblue;
+         text-decoration: none;
+         border-radius: 5px;
+      }
+
+      .sidebar{
+         flex: 1;
+         background:  aliceblue;
+         padding: 20px;
+         border-radius: 8px;
+         
+      }
+      .sidebar ul{
+         list-style: none;
+
+      }
+      .sidebar li{
+         margin-bottom: 10px;
+
+         
+      }
+
+      .image{
+         width: 150px;
+         height: 150px;
+      }
+
+      .footer{
+         text-align: center;
+         background: #0a3cff;
+         color: rgb(247, 247, 241);
+         padding: 20px;
+      }
+      @media(max-width: 768px){
+         .container{
+            flex-direction: column;
+         }
+         .header h1{
+            font-size: 2rem;
+         }
+         .btn{
+            background: #bd1111; 
+            text-decoration: underline;           
+         }
+         .sidebar{
+            background:  #bd1111;
+         }
+
+         .image{
+            margin-bottom: auto;
+            padding-left: 10px;
+         }
+
+      }  
+
+
+
+
+   </style>
+</head>
+<body>
+            <header class="header">
+                <h1>Power Academie</h1>
+                <p>Formations professionnelles et technologie</p>
+
+            </header>
+            
+   <section class="container">
+      <!--prezantasyon -->
+      <div class="content">
+         <h2>Bienvenue sur notre plateforme <br> POWER ACADEMIE</h2>
+                   
+         <P>
+           Power académie est une plateforme apprentissage qui donne des formations aux jeunes et adultes sur technologie. (HTML, CSS, JAVA SCRIP, PITHON, PHP, ect…),
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae porro, veritatis harum dicta culpa facere voluptatibus fuga? Necessitatibus veniam modi suscipit aliquam qui similique perferendis aperiam soluta voluptatibus? Odit, numquam.
+         </P>
+
+         <p>
+           Power académie donne des formations pratiques simple et fiable a tous les niveaux.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis animi quibusdam, ipsa ut a blanditiis repudiandae assumenda, distinctio odio consequuntur sequi, minus modi provident aspernatur nisi. Quaerat odio iure eius.
+         </p>
+
+         <a href="#" class="btn">Voir les Cours</a> 
+     </div>
+
+         <!--info-->
+         <div class="sidebar">
+            <h3>Nos different Services</h3>
+            <ul>
+               <li>Cours 100%  pratiques</li>
+               <li>Supports professionnels</li>
+               <li>Certificat </li>
+               <li>Classe live sous zoom</li>
+            </ul>
+            <img class="image" src="Image1.png" alt="Notre 1er image">
+
+         </div> 
+              
+   </section>
+   <footer class="footer">
+      <p>
+         &copy;Power Academie. Tout droit réserver, Désigne ingénieur Fedlin
+      </p>
+   </footer>
+</body>
+</html>
